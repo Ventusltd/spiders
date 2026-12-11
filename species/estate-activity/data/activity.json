@@ -2,38 +2,34 @@
   "schema": "estate-activity-spider.v1",
   "owner": "Ventusltd",
   "observation": "public GitHub default-branch commits, open PR head snapshots and public issue comments; not individual agent process telemetry",
-  "observed_at_utc": "2026-12-10T09:29:21.363Z",
+  "observed_at_utc": "2026-12-11T05:48:01.953Z",
   "coverage": {
     "repos_requested": 15,
     "repos_scanned": 15,
     "repo_errors": 0
   },
-  "window_start_utc": "2026-12-04T00:00:00Z",
+  "window_start_utc": "2026-12-05T00:00:00Z",
   "day_labels": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "latest_event_utc": "2026-12-10T07:37:39Z",
+  "latest_event_utc": "2026-12-11T01:32:42Z",
   "count_rule": "7 UTC calendar days; commit counts may be lower bounds if the API page cap is reached",
   "repos": [
     {
       "repo": "Ventusltd/spiders",
       "url": "https://github.com/Ventusltd/spiders",
-      "head_sha": "1738854e9edaa71c7022f140ce863d093ae7a1a7",
-      "head_commit_url": "https://github.com/Ventusltd/spiders/commit/1738854e9edaa71c7022f140ce863d093ae7a1a7",
-      "head_commit_utc": "2026-12-09T20:43:28Z",
-      "sample_count": 14,
+      "head_sha": "98e941def5f54bd349ac04da193c69198fbea4f7",
+      "head_commit_url": "https://github.com/Ventusltd/spiders/commit/98e941def5f54bd349ac04da193c69198fbea4f7",
+      "head_commit_utc": "2026-12-10T09:29:39Z",
+      "sample_count": 13,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 2
-        },
         {
           "day": "2026-12-05",
           "count": 3
@@ -56,10 +52,20 @@
         },
         {
           "day": "2026-12-10",
+          "count": 1
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
       "recent": [
+        {
+          "sha": "98e941def5f54bd349ac04da193c69198fbea4f7",
+          "url": "https://github.com/Ventusltd/spiders/commit/98e941def5f54bd349ac04da193c69198fbea4f7",
+          "utc": "2026-12-10T09:29:39Z",
+          "message": "activity-spider: refresh measured estate links and activity"
+        },
         {
           "sha": "1738854e9edaa71c7022f140ce863d093ae7a1a7",
           "url": "https://github.com/Ventusltd/spiders/commit/1738854e9edaa71c7022f140ce863d093ae7a1a7",
@@ -83,12 +89,6 @@
           "url": "https://github.com/Ventusltd/spiders/commit/50d269c03c66b28de6c60ee9dda196f4d63a1545",
           "utc": "2026-12-08T04:17:27Z",
           "message": "activity-spider: refresh measured estate links and activity"
-        },
-        {
-          "sha": "50fce6b01475545aa8cd3a4504aee2a67be1c494",
-          "url": "https://github.com/Ventusltd/spiders/commit/50fce6b01475545aa8cd3a4504aee2a67be1c494",
-          "utc": "2026-12-07T13:07:51Z",
-          "message": "activity-spider: refresh measured estate links and activity"
         }
       ]
     },
@@ -101,10 +101,6 @@
       "sample_count": 300,
       "count_is_lower_bound": true,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 0
-        },
         {
           "day": "2026-12-05",
           "count": 0
@@ -127,6 +123,10 @@
         },
         {
           "day": "2026-12-10",
+          "count": 0
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
@@ -169,13 +169,9 @@
       "head_sha": "6fa82da0fe542fef7e79e339dc3ac7ed4628814b",
       "head_commit_url": "https://github.com/Ventusltd/globalgrid2050/commit/6fa82da0fe542fef7e79e339dc3ac7ed4628814b",
       "head_commit_utc": "2026-12-09T18:10:40Z",
-      "sample_count": 39,
+      "sample_count": 35,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 4
-        },
         {
           "day": "2026-12-05",
           "count": 2
@@ -198,6 +194,10 @@
         },
         {
           "day": "2026-12-10",
+          "count": 0
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
@@ -240,13 +240,9 @@
       "head_sha": "164521d6d2767aed167f0311522b005c9ea1e445",
       "head_commit_url": "https://github.com/Ventusltd/gridatlas/commit/164521d6d2767aed167f0311522b005c9ea1e445",
       "head_commit_utc": "2026-12-09T11:01:41Z",
-      "sample_count": 53,
+      "sample_count": 52,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 1
-        },
         {
           "day": "2026-12-05",
           "count": 0
@@ -269,6 +265,10 @@
         },
         {
           "day": "2026-12-10",
+          "count": 0
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
@@ -308,16 +308,12 @@
     {
       "repo": "Ventusltd/pipelinenews",
       "url": "https://github.com/Ventusltd/pipelinenews",
-      "head_sha": "9f86eeaaaa296c42f8985c9420045fe995e46131",
-      "head_commit_url": "https://github.com/Ventusltd/pipelinenews/commit/9f86eeaaaa296c42f8985c9420045fe995e46131",
-      "head_commit_utc": "2026-12-10T07:37:39Z",
-      "sample_count": 15,
+      "head_sha": "ef9512ecd3bb0aa980e81ec85c870416e2230834",
+      "head_commit_url": "https://github.com/Ventusltd/pipelinenews/commit/ef9512ecd3bb0aa980e81ec85c870416e2230834",
+      "head_commit_utc": "2026-12-11T01:32:42Z",
+      "sample_count": 14,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 2
-        },
         {
           "day": "2026-12-05",
           "count": 3
@@ -341,9 +337,19 @@
         {
           "day": "2026-12-10",
           "count": 1
+        },
+        {
+          "day": "2026-12-11",
+          "count": 1
         }
       ],
       "recent": [
+        {
+          "sha": "ef9512ecd3bb0aa980e81ec85c870416e2230834",
+          "url": "https://github.com/Ventusltd/pipelinenews/commit/ef9512ecd3bb0aa980e81ec85c870416e2230834",
+          "utc": "2026-12-11T01:32:42Z",
+          "message": "Refresh BBC RSS metadata and source health [skip ci]"
+        },
         {
           "sha": "9f86eeaaaa296c42f8985c9420045fe995e46131",
           "url": "https://github.com/Ventusltd/pipelinenews/commit/9f86eeaaaa296c42f8985c9420045fe995e46131",
@@ -367,28 +373,18 @@
           "url": "https://github.com/Ventusltd/pipelinenews/commit/de7198ce5144e2c22aa8e843b828d2eaa3814c8f",
           "utc": "2026-12-08T18:17:26Z",
           "message": "Refresh BBC RSS metadata and source health [skip ci]"
-        },
-        {
-          "sha": "ad76cd283e33ae1aeca875c5ac053bc162ffcaf6",
-          "url": "https://github.com/Ventusltd/pipelinenews/commit/ad76cd283e33ae1aeca875c5ac053bc162ffcaf6",
-          "utc": "2026-12-08T05:00:44Z",
-          "message": "Refresh BBC RSS metadata and source health [skip ci]"
         }
       ]
     },
     {
       "repo": "Ventusltd/stars",
       "url": "https://github.com/Ventusltd/stars",
-      "head_sha": "5146bcda67cb1defcfcd24fd8698ae183dffad77",
-      "head_commit_url": "https://github.com/Ventusltd/stars/commit/5146bcda67cb1defcfcd24fd8698ae183dffad77",
-      "head_commit_utc": "2026-12-10T07:09:31Z",
-      "sample_count": 49,
+      "head_sha": "8263832dad6362ecb12e0d295be166e64f7ff6fe",
+      "head_commit_url": "https://github.com/Ventusltd/stars/commit/8263832dad6362ecb12e0d295be166e64f7ff6fe",
+      "head_commit_utc": "2026-12-11T00:40:19Z",
+      "sample_count": 45,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 7
-        },
         {
           "day": "2026-12-05",
           "count": 12
@@ -412,9 +408,31 @@
         {
           "day": "2026-12-10",
           "count": 3
+        },
+        {
+          "day": "2026-12-11",
+          "count": 3
         }
       ],
       "recent": [
+        {
+          "sha": "8263832dad6362ecb12e0d295be166e64f7ff6fe",
+          "url": "https://github.com/Ventusltd/stars/commit/8263832dad6362ecb12e0d295be166e64f7ff6fe",
+          "utc": "2026-12-11T00:40:19Z",
+          "message": "Reports from star-maker 2c477b0 (4228 test results)"
+        },
+        {
+          "sha": "29092a04752e5a8add84322fe918c691dc7708b8",
+          "url": "https://github.com/Ventusltd/stars/commit/29092a04752e5a8add84322fe918c691dc7708b8",
+          "utc": "2026-12-11T00:39:26Z",
+          "message": "Modular star 2026-12-11T00:39Z"
+        },
+        {
+          "sha": "b056cfac05c552fc55a5226b70d1784fc087b960",
+          "url": "https://github.com/Ventusltd/stars/commit/b056cfac05c552fc55a5226b70d1784fc087b960",
+          "utc": "2026-12-11T00:25:15Z",
+          "message": "Reports from star-maker 2c477b0 (4228 test results)"
+        },
         {
           "sha": "5146bcda67cb1defcfcd24fd8698ae183dffad77",
           "url": "https://github.com/Ventusltd/stars/commit/5146bcda67cb1defcfcd24fd8698ae183dffad77",
@@ -426,24 +444,6 @@
           "url": "https://github.com/Ventusltd/stars/commit/bc6ab89f475317f9dc871c0cb4bd64b02374c345",
           "utc": "2026-12-10T07:08:39Z",
           "message": "Modular star 2026-12-10T07:08Z"
-        },
-        {
-          "sha": "7a4bbbd98314374cbe7785ec1b2304c2680c57c2",
-          "url": "https://github.com/Ventusltd/stars/commit/7a4bbbd98314374cbe7785ec1b2304c2680c57c2",
-          "utc": "2026-12-10T07:00:16Z",
-          "message": "Reports from star-maker 2c477b0 (4228 test results)"
-        },
-        {
-          "sha": "fb13741fede405ffd2ccbe14e7b5c0034743aba5",
-          "url": "https://github.com/Ventusltd/stars/commit/fb13741fede405ffd2ccbe14e7b5c0034743aba5",
-          "utc": "2026-12-09T17:23:31Z",
-          "message": "Reports from star-maker 2c477b0 (4228 test results)"
-        },
-        {
-          "sha": "2c5d7d586fc88a0405c756670efa9c690f6ef4d5",
-          "url": "https://github.com/Ventusltd/stars/commit/2c5d7d586fc88a0405c756670efa9c690f6ef4d5",
-          "utc": "2026-12-09T17:22:31Z",
-          "message": "Modular star 2026-12-09T17:22Z"
         }
       ]
     },
@@ -456,10 +456,6 @@
       "sample_count": 1,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 0
-        },
         {
           "day": "2026-12-05",
           "count": 1
@@ -483,6 +479,10 @@
         {
           "day": "2026-12-10",
           "count": 0
+        },
+        {
+          "day": "2026-12-11",
+          "count": 0
         }
       ],
       "recent": [
@@ -497,16 +497,12 @@
     {
       "repo": "Ventusltd/kuiper-belt",
       "url": "https://github.com/Ventusltd/kuiper-belt",
-      "head_sha": "15b6b5b71c0ed530baf57e7bbee57a66d907858b",
-      "head_commit_url": "https://github.com/Ventusltd/kuiper-belt/commit/15b6b5b71c0ed530baf57e7bbee57a66d907858b",
-      "head_commit_utc": "2026-12-10T05:54:50Z",
-      "sample_count": 32,
+      "head_sha": "27ad0349cbe849f75f232faba0f29030dcc8c3cf",
+      "head_commit_url": "https://github.com/Ventusltd/kuiper-belt/commit/27ad0349cbe849f75f232faba0f29030dcc8c3cf",
+      "head_commit_utc": "2026-12-10T23:27:47Z",
+      "sample_count": 26,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 8
-        },
         {
           "day": "2026-12-05",
           "count": 7
@@ -529,10 +525,26 @@
         },
         {
           "day": "2026-12-10",
-          "count": 2
+          "count": 4
+        },
+        {
+          "day": "2026-12-11",
+          "count": 0
         }
       ],
       "recent": [
+        {
+          "sha": "27ad0349cbe849f75f232faba0f29030dcc8c3cf",
+          "url": "https://github.com/Ventusltd/kuiper-belt/commit/27ad0349cbe849f75f232faba0f29030dcc8c3cf",
+          "utc": "2026-12-10T23:27:47Z",
+          "message": "agent-start: refresh public source identities"
+        },
+        {
+          "sha": "f18078ee8643df04a044657bef3993317a35d5e2",
+          "url": "https://github.com/Ventusltd/kuiper-belt/commit/f18078ee8643df04a044657bef3993317a35d5e2",
+          "utc": "2026-12-10T23:00:25Z",
+          "message": "engine: lines standing and the wafer grown, measured by GitHub Actions"
+        },
         {
           "sha": "15b6b5b71c0ed530baf57e7bbee57a66d907858b",
           "url": "https://github.com/Ventusltd/kuiper-belt/commit/15b6b5b71c0ed530baf57e7bbee57a66d907858b",
@@ -550,18 +562,6 @@
           "url": "https://github.com/Ventusltd/kuiper-belt/commit/00b183be22cb1dc26c504a81f6bb27985db48259",
           "utc": "2026-12-09T15:23:44Z",
           "message": "agent-start: refresh public source identities"
-        },
-        {
-          "sha": "6aa45a73623b6ed853b966bb3f5b79dce5466fc4",
-          "url": "https://github.com/Ventusltd/kuiper-belt/commit/6aa45a73623b6ed853b966bb3f5b79dce5466fc4",
-          "utc": "2026-12-09T11:39:20Z",
-          "message": "engine: lines standing and the wafer grown, measured by GitHub Actions"
-        },
-        {
-          "sha": "47d22a069962a1f4633d08582592d934276f0138",
-          "url": "https://github.com/Ventusltd/kuiper-belt/commit/47d22a069962a1f4633d08582592d934276f0138",
-          "utc": "2026-12-09T02:03:56Z",
-          "message": "agent-start: refresh public source identities"
         }
       ]
     },
@@ -574,10 +574,6 @@
       "sample_count": 0,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 0
-        },
         {
           "day": "2026-12-05",
           "count": 0
@@ -600,6 +596,10 @@
         },
         {
           "day": "2026-12-10",
+          "count": 0
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
@@ -615,23 +615,19 @@
     {
       "repo": "Ventusltd/cosmic",
       "url": "https://github.com/Ventusltd/cosmic",
-      "head_sha": "ca69327299e84717b4ffe6e9ed72d5428f17e1e7",
-      "head_commit_url": "https://github.com/Ventusltd/cosmic/commit/ca69327299e84717b4ffe6e9ed72d5428f17e1e7",
-      "head_commit_utc": "2026-12-07T10:53:42Z",
+      "head_sha": "4f512ff62215bc862b395d101046a43c0c32329d",
+      "head_commit_url": "https://github.com/Ventusltd/cosmic/commit/4f512ff62215bc862b395d101046a43c0c32329d",
+      "head_commit_utc": "2026-12-10T23:50:07Z",
       "sample_count": 300,
       "count_is_lower_bound": true,
       "day_counts": [
         {
-          "day": "2026-12-04",
+          "day": "2026-12-05",
           "count": 0
         },
         {
-          "day": "2026-12-05",
-          "count": 5
-        },
-        {
           "day": "2026-12-06",
-          "count": 201
+          "count": 196
         },
         {
           "day": "2026-12-07",
@@ -647,39 +643,43 @@
         },
         {
           "day": "2026-12-10",
+          "count": 10
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
       "recent": [
         {
-          "sha": "ca69327299e84717b4ffe6e9ed72d5428f17e1e7",
-          "url": "https://github.com/Ventusltd/cosmic/commit/ca69327299e84717b4ffe6e9ed72d5428f17e1e7",
-          "utc": "2026-12-07T10:53:42Z",
-          "message": "Drone View 6 without TF2-4 (prepared in case the owner declines, addendum 75): revert the TF2-4 merge 4b1770a, so lines from 2.5 km up draw exactly as live Dron"
+          "sha": "4f512ff62215bc862b395d101046a43c0c32329d",
+          "url": "https://github.com/Ventusltd/cosmic/commit/4f512ff62215bc862b395d101046a43c0c32329d",
+          "utc": "2026-12-10T23:50:07Z",
+          "message": "Drone View: 1000 km/h normal, 20000 km/h FAST, HOVER local survey"
         },
         {
-          "sha": "25f97a28920811fa577275cf8302246adf62a56e",
-          "url": "https://github.com/Ventusltd/cosmic/commit/25f97a28920811fa577275cf8302246adf62a56e",
-          "utc": "2026-12-07T09:37:59Z",
-          "message": "Drone View 6: one visible Pylons row: the layers panel's Pylons row carries hidden while GRID's own Pylons row (ART-1) is on the page (coordinator's ruling, opt"
+          "sha": "8a39469419e01e5164bdf76f3d4b952c835bfb1b",
+          "url": "https://github.com/Ventusltd/cosmic/commit/8a39469419e01e5164bdf76f3d4b952c835bfb1b",
+          "utc": "2026-12-10T23:49:48Z",
+          "message": "FAST 20000 km/h transit; fix intercepted FAST click; HOVER resets local flight"
         },
         {
-          "sha": "d027a44fe319dfb3313b238cc8f0c01d0535c187",
-          "url": "https://github.com/Ventusltd/cosmic/commit/d027a44fe319dfb3313b238cc8f0c01d0535c187",
-          "utc": "2026-12-07T03:37:13Z",
-          "message": "Drone View 5b slice: merge pkg/TF20-5 b078f9b (test only: the model-label checks read TF15's ground rows by data-p-ground and require each attribute to agree wi"
+          "sha": "ba6b919598112137c6270ad5dc829d3b0035336c",
+          "url": "https://github.com/Ventusltd/cosmic/commit/ba6b919598112137c6270ad5dc829d3b0035336c",
+          "utc": "2026-12-10T23:48:26Z",
+          "message": "Default 1000 km/h, selectable FAST 2000 km/h, retain proportional stick"
         },
         {
-          "sha": "2e1234d940771cf35dfde41d2b59a3d5ea17db6e",
-          "url": "https://github.com/Ventusltd/cosmic/commit/2e1234d940771cf35dfde41d2b59a3d5ea17db6e",
-          "utc": "2026-12-07T03:37:03Z",
-          "message": "Drone View 5b slice: merge pkg/TF15-layers 4298f9e (views and layers: one more GRID section, \"Layers and ground views\", 11 layers and 6 ground views each with i"
+          "sha": "fea5b9005fd040880722e81e58b93af1238baa4a",
+          "url": "https://github.com/Ventusltd/cosmic/commit/fea5b9005fd040880722e81e58b93af1238baa4a",
+          "utc": "2026-12-10T23:30:07Z",
+          "message": "Drone View: adaptive travel rendering candidate (protected live pointer unchanged)"
         },
         {
-          "sha": "4b1770a043d19d88d7ec923320f4c19f2e248cfa",
-          "url": "https://github.com/Ventusltd/cosmic/commit/4b1770a043d19d88d7ec923320f4c19f2e248cfa",
-          "utc": "2026-12-07T03:31:33Z",
-          "message": "Drone View 5b slice: merge pkg/TF2-4 e7cdaf0 (lines on their mapped route: within 15 m from 2.5 km up, 0.8 px at 26 km; A7's four-view counts re-pinned for the "
+          "sha": "e8c0af3a20f1819292dafeab870ab4e6e1566774",
+          "url": "https://github.com/Ventusltd/cosmic/commit/e8c0af3a20f1819292dafeab870ab4e6e1566774",
+          "utc": "2026-12-10T23:29:48Z",
+          "message": "Promote verified 1000 km/h Drone View generation; preserve rollback"
         }
       ]
     },
@@ -692,10 +692,6 @@
       "sample_count": 17,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 0
-        },
         {
           "day": "2026-12-05",
           "count": 1
@@ -718,6 +714,10 @@
         },
         {
           "day": "2026-12-10",
+          "count": 0
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
@@ -764,10 +764,6 @@
       "count_is_lower_bound": false,
       "day_counts": [
         {
-          "day": "2026-12-04",
-          "count": 0
-        },
-        {
           "day": "2026-12-05",
           "count": 0
         },
@@ -789,6 +785,10 @@
         },
         {
           "day": "2026-12-10",
+          "count": 0
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
@@ -811,10 +811,6 @@
       "count_is_lower_bound": false,
       "day_counts": [
         {
-          "day": "2026-12-04",
-          "count": 0
-        },
-        {
           "day": "2026-12-05",
           "count": 1
         },
@@ -836,6 +832,10 @@
         },
         {
           "day": "2026-12-10",
+          "count": 0
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
@@ -858,10 +858,6 @@
       "count_is_lower_bound": false,
       "day_counts": [
         {
-          "day": "2026-12-04",
-          "count": 0
-        },
-        {
           "day": "2026-12-05",
           "count": 1
         },
@@ -883,6 +879,10 @@
         },
         {
           "day": "2026-12-10",
+          "count": 0
+        },
+        {
+          "day": "2026-12-11",
           "count": 0
         }
       ],
@@ -898,16 +898,12 @@
     {
       "repo": "Ventusltd/time-stone",
       "url": "https://github.com/Ventusltd/time-stone",
-      "head_sha": "390d71be2f9b98cfeb82e9acaee76d3d30956640",
-      "head_commit_url": "https://github.com/Ventusltd/time-stone/commit/390d71be2f9b98cfeb82e9acaee76d3d30956640",
-      "head_commit_utc": "2026-12-10T04:18:30Z",
-      "sample_count": 15,
+      "head_sha": "0f80c5c58badf2ba51b27ff572ca47709b9c6276",
+      "head_commit_url": "https://github.com/Ventusltd/time-stone/commit/0f80c5c58badf2ba51b27ff572ca47709b9c6276",
+      "head_commit_utc": "2026-12-10T19:54:40Z",
+      "sample_count": 14,
       "count_is_lower_bound": false,
       "day_counts": [
-        {
-          "day": "2026-12-04",
-          "count": 2
-        },
         {
           "day": "2026-12-05",
           "count": 3
@@ -930,10 +926,20 @@
         },
         {
           "day": "2026-12-10",
-          "count": 1
+          "count": 2
+        },
+        {
+          "day": "2026-12-11",
+          "count": 0
         }
       ],
       "recent": [
+        {
+          "sha": "0f80c5c58badf2ba51b27ff572ca47709b9c6276",
+          "url": "https://github.com/Ventusltd/time-stone/commit/0f80c5c58badf2ba51b27ff572ca47709b9c6276",
+          "utc": "2026-12-10T19:54:40Z",
+          "message": "watch: what changed"
+        },
         {
           "sha": "390d71be2f9b98cfeb82e9acaee76d3d30956640",
           "url": "https://github.com/Ventusltd/time-stone/commit/390d71be2f9b98cfeb82e9acaee76d3d30956640",
@@ -956,12 +962,6 @@
           "sha": "71e418f4f7d2643d262d403463d5d9fa3506f4e9",
           "url": "https://github.com/Ventusltd/time-stone/commit/71e418f4f7d2643d262d403463d5d9fa3506f4e9",
           "utc": "2026-12-08T13:29:09Z",
-          "message": "watch: what changed"
-        },
-        {
-          "sha": "0e239d2bbbe712682b379514e13c9ebdfc237065",
-          "url": "https://github.com/Ventusltd/time-stone/commit/0e239d2bbbe712682b379514e13c9ebdfc237065",
-          "utc": "2026-12-08T02:20:42Z",
           "message": "watch: what changed"
         }
       ]
@@ -1915,15 +1915,15 @@
       ]
     },
     "kuiper": {
-      "source_commit": "15b6b5b71c0ed530baf57e7bbee57a66d907858b",
+      "source_commit": "27ad0349cbe849f75f232faba0f29030dcc8c3cf",
       "file": "cosmos/standing.tsv",
       "pinned_rows": 110,
       "comparisons": [
         {
           "repo": "Ventusltd/cosmic",
           "pinned_sha": "ca69327299e8",
-          "observed_sha": "ca69327299e84717b4ffe6e9ed72d5428f17e1e7",
-          "status": "aligned"
+          "observed_sha": "4f512ff62215bc862b395d101046a43c0c32329d",
+          "status": "lagging"
         },
         {
           "repo": "Ventusltd/cvaa",
@@ -1945,8 +1945,8 @@
         },
         {
           "repo": "Ventusltd/kuiper-belt",
-          "pinned_sha": "00b183be22cb",
-          "observed_sha": "15b6b5b71c0ed530baf57e7bbee57a66d907858b",
+          "pinned_sha": "15b6b5b71c0e",
+          "observed_sha": "27ad0349cbe849f75f232faba0f29030dcc8c3cf",
           "status": "lagging"
         },
         {
@@ -1957,14 +1957,14 @@
         },
         {
           "repo": "Ventusltd/pipelinenews",
-          "pinned_sha": "39f075d4cabe",
-          "observed_sha": "9f86eeaaaa296c42f8985c9420045fe995e46131",
+          "pinned_sha": "9f86eeaaaa29",
+          "observed_sha": "ef9512ecd3bb0aa980e81ec85c870416e2230834",
           "status": "lagging"
         },
         {
           "repo": "Ventusltd/spiders",
-          "pinned_sha": "1738854e9eda",
-          "observed_sha": "1738854e9edaa71c7022f140ce863d093ae7a1a7",
+          "pinned_sha": "98e941def5f5",
+          "observed_sha": "98e941def5f54bd349ac04da193c69198fbea4f7",
           "status": "aligned"
         },
         {
@@ -1987,8 +1987,8 @@
         },
         {
           "repo": "Ventusltd/stars",
-          "pinned_sha": "fb13741fede4",
-          "observed_sha": "5146bcda67cb1defcfcd24fd8698ae183dffad77",
+          "pinned_sha": "5146bcda67cb",
+          "observed_sha": "8263832dad6362ecb12e0d295be166e64f7ff6fe",
           "status": "lagging"
         },
         {
@@ -1999,9 +1999,9 @@
         },
         {
           "repo": "Ventusltd/time-stone",
-          "pinned_sha": "73fc97d610d8",
-          "observed_sha": "390d71be2f9b98cfeb82e9acaee76d3d30956640",
-          "status": "lagging"
+          "pinned_sha": "0f80c5c58bad",
+          "observed_sha": "0f80c5c58badf2ba51b27ff572ca47709b9c6276",
+          "status": "aligned"
         },
         {
           "repo": "Ventusltd/ventus-grid-engine",
@@ -2012,15 +2012,15 @@
       ]
     },
     "stars": {
-      "source_commit": "5146bcda67cb1defcfcd24fd8698ae183dffad77",
+      "source_commit": "8263832dad6362ecb12e0d295be166e64f7ff6fe",
       "file": "modular/source.json",
-      "source_generated_utc": "2026-12-10T07:05:57.094Z",
+      "source_generated_utc": "2026-12-11T00:36:25.663Z",
       "pinned_rows": 109,
       "comparisons": [
         {
           "repo": "Ventusltd/cosmic",
-          "pinned_sha": "ca69327299e84717b4ffe6e9ed72d5428f17e1e7",
-          "observed_sha": "ca69327299e84717b4ffe6e9ed72d5428f17e1e7",
+          "pinned_sha": "4f512ff62215bc862b395d101046a43c0c32329d",
+          "observed_sha": "4f512ff62215bc862b395d101046a43c0c32329d",
           "status": "aligned"
         },
         {
@@ -2043,8 +2043,8 @@
         },
         {
           "repo": "Ventusltd/kuiper-belt",
-          "pinned_sha": "15b6b5b71c0ed530baf57e7bbee57a66d907858b",
-          "observed_sha": "15b6b5b71c0ed530baf57e7bbee57a66d907858b",
+          "pinned_sha": "27ad0349cbe849f75f232faba0f29030dcc8c3cf",
+          "observed_sha": "27ad0349cbe849f75f232faba0f29030dcc8c3cf",
           "status": "aligned"
         },
         {
@@ -2055,14 +2055,14 @@
         },
         {
           "repo": "Ventusltd/pipelinenews",
-          "pinned_sha": "39f075d4cabee78af41426993327ddaa783e3a4b",
-          "observed_sha": "9f86eeaaaa296c42f8985c9420045fe995e46131",
+          "pinned_sha": "9f86eeaaaa296c42f8985c9420045fe995e46131",
+          "observed_sha": "ef9512ecd3bb0aa980e81ec85c870416e2230834",
           "status": "lagging"
         },
         {
           "repo": "Ventusltd/spiders",
-          "pinned_sha": "1738854e9edaa71c7022f140ce863d093ae7a1a7",
-          "observed_sha": "1738854e9edaa71c7022f140ce863d093ae7a1a7",
+          "pinned_sha": "98e941def5f54bd349ac04da193c69198fbea4f7",
+          "observed_sha": "98e941def5f54bd349ac04da193c69198fbea4f7",
           "status": "aligned"
         },
         {
@@ -2091,8 +2091,8 @@
         },
         {
           "repo": "Ventusltd/time-stone",
-          "pinned_sha": "390d71be2f9b98cfeb82e9acaee76d3d30956640",
-          "observed_sha": "390d71be2f9b98cfeb82e9acaee76d3d30956640",
+          "pinned_sha": "0f80c5c58badf2ba51b27ff572ca47709b9c6276",
+          "observed_sha": "0f80c5c58badf2ba51b27ff572ca47709b9c6276",
           "status": "aligned"
         },
         {
